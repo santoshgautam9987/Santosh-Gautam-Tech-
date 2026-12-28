@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Santosh Satyarthi Tech - Website, Android App, Computer, Windows and Digital Services.">
+<title>Santosh Satyarthi Tech | Digital Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101a35;--navy2:#17264a;--blue:#315eea;--cyan:#25c5d2;--ink:#17213b;--muted:#68748c;--bg:#f5f7fc;--line:#e6eaf2;--white:#fff;--green:#0c9b68;--shadow:0 18px 55px #13244d12}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Hind,sans-serif}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#101a35f5;color:#fff;backdrop-filter:blur(14px);box-shadow:0 6px 24px #06122c25}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-weight:800;letter-spacing:-.5px;font-size:18px;line-height:1.15}.brand span{color:#54dce3}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#b9c7e2;margin-top:5px}nav{display:flex;gap:22px;align-items:center;font-size:13px;color:#e6edfb}nav a:hover{color:#69e1e6}.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:12px;padding:13px 19px;background:linear-gradient(110deg,var(--blue),#6545df);color:white;font-weight:700;cursor:pointer;font:inherit;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn-outline{border:1px solid #ffffff55;background:transparent;color:#fff}
+.hero{position:relative;overflow:hidden;color:white;background:radial-gradient(circle at 82% 15%,#3156a5 0,transparent 31%),linear-gradient(120deg,#101a35,#172c59 65%,#173e70);padding:88px 0 82px}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff16;border-radius:50%;right:-160px;bottom:-280px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;position:relative;z-index:1}.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.8px;color:#62e0e5;text-transform:uppercase}.hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.08;letter-spacing:-1.8px;margin:17px 0}.hero p{max-width:650px;color:#d5e0f4;line-height:1.85;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.hero-panel{padding:28px;border:1px solid #ffffff30;border-radius:24px;background:#ffffff12;backdrop-filter:blur(12px)}.hero-panel strong{font-size:46px;display:block}.hero-panel p{font-size:14px;margin-bottom:0}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.chip{font-size:12px;padding:8px 11px;border:1px solid #ffffff35;border-radius:40px;color:#edf6ff}
+section{padding:76px 0}.section-head{text-align:center;max-width:740px;margin:0 auto 36px}.section-head h2{font-size:clamp(28px,4vw,40px);margin:0 0 11px;letter-spacing:-.8px}.section-head p{color:var(--muted);line-height:1.8;margin:0}.toolbar{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:22px}.search{flex:1;min-width:220px;max-width:390px;border:1px solid var(--line);border-radius:12px;padding:13px 15px;font:inherit;background:#fff}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:white;color:#4f5b73;border-radius:30px;padding:9px 13px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}.filter.active{background:#eaf0ff;color:var(--blue);border-color:#cbd8ff}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 28px #10234b08;display:flex;flex-direction:column;min-height:220px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d4def7}.service-top{display:flex;align-items:center;gap:13px;margin-bottom:13px}.ico{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:14px;background:#edf2ff;font-size:23px}.service h3{font-size:16px;margin:0;line-height:1.35}.service p{font-size:13px;color:var(--muted);line-height:1.65;margin:0 0 18px;flex:1}.service-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font-size:18px;font-weight:800;color:var(--blue)}.price small{display:block;font-size:10px;color:var(--muted);font-weight:500;margin-top:2px}.mini{padding:9px 12px;border-radius:9px;font-size:12px}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:310px 1fr;gap:48px;align-items:center;max-width:930px;margin:auto}.portrait-wrap{position:relative}.portrait{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:25px;border:6px solid white;box-shadow:var(--shadow);background:#eee}.portrait-wrap:after{content:"";position:absolute;inset:12px -12px -12px 12px;border:2px solid #dce6ff;border-radius:25px;z-index:0}.portrait{position:relative;z-index:1}.about-copy h3{font-size:30px;margin:9px 0}.about-copy p{color:var(--muted);line-height:1.9}.founder-tag{display:inline-block;background:#edf2ff;color:var(--blue);padding:8px 12px;border-radius:30px;font-size:12px;font-weight:800}.trust{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.trust span{font-size:12px;color:#52617b;background:#f3f6fc;padding:9px 12px;border-radius:9px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{background:white;border:1px solid var(--line);padding:21px;border-radius:16px}.step b{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#eaf0ff;color:var(--blue);margin-bottom:13px}.step p{font-size:13px;line-height:1.65;color:var(--muted);margin-bottom:0}
+.order-section{background:linear-gradient(135deg,#edf2ff,#f8faff)}.formbox{max-width:760px;margin:auto;background:#fff;padding:30px;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{margin-bottom:16px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #dce3ef;border-radius:10px;font:inherit;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #315eea14}.total{display:flex;justify-content:space-between;align-items:center;padding:16px;background:#eff3ff;border-radius:11px;margin:8px 0 17px;font-weight:700}.total strong{font-size:23px;color:var(--blue)}.wide{width:100%}.note{font-size:12px;color:var(--muted);line-height:1.7;margin:12px 0 0}.contact{background:var(--navy);color:white;text-align:center}.contact p{color:#c7d4ec;line-height:1.8}.contact .btn{background:#0c9b68;margin-top:10px}footer{background:#091126;color:#aab8d2;text-align:center;padding:22px;font-size:12px}
+@media(max-width:900px){nav{gap:12px}.hero-grid{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:250px 1fr;gap:30px}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.nav{min-height:68px}.nav nav{display:none}.nav>.btn{padding:10px 12px;font-size:12px}.hero{padding:65px 0}.hero h1{letter-spacing:-1px}.services{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr;text-align:center}.portrait-wrap{max-width:250px;margin:0 auto 10px}.trust{justify-content:center}.grid2{grid-template-columns:1fr}.formbox{padding:20px}section{padding:58px 0}.steps{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">SANTOSH <span style="color:#54dce3">SATYARTHI</span> TECH<small>DIGITAL SOLUTIONS</small></a>
+<nav><a href="#home">होम</a><a href="#services">सभी सेवाएं</a><a href="#about">मेरे बारे में</a><a href="#order">ऑर्डर</a><a href="#contact">संपर्क</a></nav>
+<a class="btn" href="#order">सेवा बुक करें</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Technology • Digital • Support</div>
+<h1>आपके बिजनेस को<br>डिजिटल पहचान।</h1>
+<p>वेबसाइट और Android ऐप से लेकर कंप्यूटर, Windows और डिजिटल सेवाओं तक — अपनी जरूरत की सेवा चुनें और हमें ऑर्डर भेजें।</p>
+<div class="hero-actions"><a class="btn" href="#services">सभी सेवाएं देखें</a><a class="btn btn-outline" href="https://wa.me/917990204562" target="_blank" rel="noopener">WhatsApp संपर्क</a></div>
+<div class="chips"><span class="chip">✓ स्पष्ट सर्विस जानकारी</span><span class="chip">✓ मोबाइल-फ्रेंडली</span><span class="chip">✓ सीधा संपर्क</span></div>
+</div>
+<div class="hero-panel"><div class="eyebrow">SANTOSH SATYARTHI TECH</div><strong>Digital<br>Made Simple.</strong><p>आपकी जरूरत के अनुसार टेक्नोलॉजी समाधान और व्यक्तिगत सहायता।</p></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">WHAT WE OFFER</div><h2>हमारी सभी सेवाएं</h2><p>नीचे दी गई सेवाओं में से चुनें। जिन सेवाओं की कीमत तय है, वह दिखाई गई है। बाकी सेवाओं की कीमत काम की जरूरत समझने के बाद बताई जाएगी।</p></div>
+<div class="toolbar"><input class="search" id="search" placeholder="सेवा खोजें..." aria-label="सेवा खोजें"><div class="filters" id="filters">
+<button class="filter active" data-filter="all">सभी</button><button class="filter" data-filter="web">वेबसाइट</button><button class="filter" data-filter="app">Android ऐप</button><button class="filter" data-filter="computer">कंप्यूटर</button><button class="filter" data-filter="digital">डिजिटल</button>
+</div></div>
+<div class="services" id="serviceGrid">
+<article class="service" data-cat="web" data-name="website design business website"><div class="service-top"><div class="ico">🌐</div><h3>Business Website Design</h3></div><p>दुकान, कंपनी और छोटे-बड़े बिजनेस के लिए प्रोफेशनल वेबसाइट।</p><div class="service-bottom"><div class="price">₹21,000<small>शुरुआती पैकेज</small></div><button class="btn mini" onclick="choose('Website Design',21000)">ऑर्डर</button></div></article>
+<article class="service" data-cat="web" data-name="ecommerce online store"><div class="service-top"><div class="ico">🛒</div><h3>E-commerce Website</h3></div><p>प्रोडक्ट, कैटलॉग, कार्ट और ऑनलाइन बिक्री वाली वेबसाइट।</p><div class="service-bottom"><div class="price">कीमत पूछें<small>काम के अनुसार</small></div><button class="btn mini" onclick="choose('E-commerce Website')">ऑर्डर</button></div></article>
+<article class="service" data-cat="web" data-name="portfolio personal website"><div class="service-top"><div class="ico">🧑‍💼</div><h3>Personal / Portfolio Website</h3></div><p>व्यक्तिगत प्रोफाइल, काम और उपलब्धियों को दिखाने वाली वेबसाइट।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Personal / Portfolio Website')">ऑर्डर</button></div></article>
+<article class="service" data-cat="web" data-name="landing page"><div class="service-top"><div class="ico">📄</div><h3>Landing Page</h3></div><p>किसी एक प्रोडक्ट, सेवा या प्रचार के लिए आकर्षक पेज।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Landing Page')">ऑर्डर</button></div></article>
+<article class="service" data-cat="web" data-name="website redesign update"><div class="service-top"><div class="ico">🎨</div><h3>Website Redesign</h3></div><p>पुरानी वेबसाइट का नया डिजाइन और मोबाइल लेआउट।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Website Redesign')">ऑर्डर</button></div></article>
+<article class="service" data-cat="web" data-name="website maintenance domain hosting"><div class="service-top"><div class="ico">🔧</div><h3>Website Maintenance</h3></div><p>वेबसाइट अपडेट, छोटे बदलाव और रखरखाव सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Website Maintenance')">ऑर्डर</button></div></article>
+
+<article class="service" data-cat="app" data-name="android app development"><div class="service-top"><div class="ico">📱</div><h3>Android App Development</h3></div><p>आपके बिजनेस या सेवा के लिए Android मोबाइल ऐप।</p><div class="service-bottom"><div class="price">₹22,000<small>शुरुआती पैकेज</small></div><button class="btn mini" onclick="choose('Android App Development',22000)">ऑर्डर</button></div></article>
+<article class="service" data-cat="app" data-name="business app"><div class="service-top"><div class="ico">🏢</div><h3>Business Management App</h3></div><p>बिजनेस की जरूरत के अनुसार रिकॉर्ड और मैनेजमेंट ऐप।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Business Management App')">ऑर्डर</button></div></article>
+<article class="service" data-cat="app" data-name="booking appointment app"><div class="service-top"><div class="ico">📅</div><h3>Booking / Appointment App</h3></div><p>बुकिंग और अपॉइंटमेंट अनुरोध के लिए ऐप।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Booking / Appointment App')">ऑर्डर</button></div></article>
+<article class="service" data-cat="app" data-name="app update bug fixing"><div class="service-top"><div class="ico">🧩</div><h3>App Update / Bug Fixing</h3></div><p>मौजूदा ऐप में बदलाव, सुधार और समस्या की जांच।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('App Update / Bug Fixing')">ऑर्डर</button></div></article>
+
+<article class="service" data-cat="computer" data-name="computer windows services"><div class="service-top"><div class="ico">💻</div><h3>Computer / Windows Services</h3></div><p>कंप्यूटर और Windows से जुड़ी सामान्य सेवाएं।</p><div class="service-bottom"><div class="price">₹999<small>शुरुआती सेवा</small></div><button class="btn mini" onclick="choose('Computer / Windows Services',999)">ऑर्डर</button></div></article>
+<article class="service" data-cat="computer" data-name="windows installation setup"><div class="service-top"><div class="ico">🪟</div><h3>Windows Installation</h3></div><p>Windows इंस्टॉलेशन और शुरुआती सेटअप सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Windows Installation')">ऑर्डर</button></div></article>
+<article class="service" data-cat="computer" data-name="software installation setup"><div class="service-top"><div class="ico">📀</div><h3>Software Installation</h3></div><p>वैध सॉफ्टवेयर इंस्टॉलेशन और सेटअप सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Software Installation')">ऑर्डर</button></div></article>
+<article class="service" data-cat="computer" data-name="driver printer setup"><div class="service-top"><div class="ico">🖨️</div><h3>Driver / Printer Setup</h3></div><p>ड्राइवर, प्रिंटर और सामान्य डिवाइस कनेक्शन सेटअप।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Driver / Printer Setup')">ऑर्डर</button></div></article>
+<article class="service" data-cat="computer" data-name="computer troubleshooting repair"><div class="service-top"><div class="ico">🧰</div><h3>Computer Troubleshooting</h3></div><p>धीमे कंप्यूटर, स्टार्टअप और सामान्य त्रुटियों की जांच।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Computer Troubleshooting')">ऑर्डर</button></div></article>
+<article class="service" data-cat="computer" data-name="backup data transfer"><div class="service-top"><div class="ico">💾</div><h3>Backup / Data Transfer</h3></div><p>फाइल बैकअप और डिवाइस के बीच डेटा ट्रांसफर सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Backup / Data Transfer')">ऑर्डर</button></div></article>
+
+<article class="service" data-cat="digital" data-name="technical support"><div class="service-top"><div class="ico">🛠️</div><h3>Technical Support</h3></div><p>तकनीकी समस्या समझने और समाधान में सहायता।</p><div class="service-bottom"><div class="price">₹300<small>शुरुआती सहायता</small></div><button class="btn mini" onclick="choose('Technical Support',300)">ऑर्डर</button></div></article>
+<article class="service" data-cat="digital" data-name="logo design graphic design"><div class="service-top"><div class="ico">✏️</div><h3>Logo / Graphic Design</h3></div><p>बिजनेस लोगो, बैनर और डिजिटल ग्राफिक्स डिजाइन।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Logo / Graphic Design')">ऑर्डर</button></div></article>
+<article class="service" data-cat="digital" data-name="social media post design"><div class="service-top"><div class="ico">📣</div><h3>Social Media Design</h3></div><p>सोशल मीडिया पोस्ट, कवर और प्रचार सामग्री डिजाइन।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Social Media Design')">ऑर्डर</button></div></article>
+<article class="service" data-cat="digital" data-name="seo search engine optimization"><div class="service-top"><div class="ico">🔎</div><h3>Basic SEO Setup</h3></div><p>वेबसाइट के बेसिक सर्च इंजन सेटअप में सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Basic SEO Setup')">ऑर्डर</button></div></article>
+<article class="service" data-cat="digital" data-name="email setup business email"><div class="service-top"><div class="ico">✉️</div><h3>Business Email Setup</h3></div><p>बिजनेस ईमेल और ईमेल क्लाइंट सेटअप सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Business Email Setup')">ऑर्डर</button></div></article>
+<article class="service" data-cat="digital" data-name="google business profile"><div class="service-top"><div class="ico">📍</div><h3>Google Business Profile Help</h3></div><p>बिजनेस प्रोफाइल बनाने और जानकारी अपडेट करने में सहायता।</p><div class="service-bottom"><div class="price">कीमत पूछें</div><button class="btn mini" onclick="choose('Google Business Profile Help')">ऑर्डर</button></div></article>
+</div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+<div class="section-head"><div class="eyebrow">ABOUT THE FOUNDER</div><h2>मेरे बारे में</h2><p>आपका काम सीधे सेवा प्रदाता तक पहुंचे।</p></div>
+<div class="about-grid">
+<div class="portrait-wrap"><img class="portrait" src="founder.jpg" alt="Santosh Satyarthi - Founder"></div>
+<div class="about-copy"><span class="founder-tag">संस्थापक एवं संचालक</span><h3>Santosh Satyarthi</h3><p>Santosh Satyarthi Tech के माध्यम से वेबसाइट डिजाइन, Android ऐप, कंप्यूटर/Windows और डिजिटल सहायता संबंधी सेवाओं के ऑर्डर लिए जाते हैं। अपनी जरूरत और काम का विवरण भेजें; सेवा की उपलब्धता और अंतिम कीमत की पुष्टि आपसे संपर्क करके की जाएगी।</p><div class="trust"><span>✓ सीधा संपर्क</span><span>✓ काम के अनुसार समाधान</span><span>✓ स्पष्ट कीमत की पुष्टि</span></div></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="section-head"><h2>ऑर्डर कैसे करें?</h2><p>अपनी सेवा चुनें और जानकारी भेजें।</p></div><div class="steps">
+<div class="step"><b>1</b><strong>सेवा चुनें</strong><p>सेवा सूची में अपनी जरूरत चुनें।</p></div>
+<div class="step"><b>2</b><strong>जानकारी भरें</strong><p>नाम, मोबाइल और काम का विवरण लिखें।</p></div>
+<div class="step"><b>3</b><strong>WhatsApp पर भेजें</strong><p>आपका ऑर्डर विवरण WhatsApp में खुलेगा। Send दबाएं।</p></div>
+<div class="step"><b>4</b><strong>कीमत की पुष्टि</strong><p>काम समझने के बाद अंतिम कीमत और समय बताया जाएगा।</p></div>
+</div></div></section>
+
+<section class="order-section" id="order"><div class="wrap">
+<div class="section-head"><h2>अपना ऑर्डर भेजें</h2><p>फॉर्म भरें। तय कीमत वाली सेवाओं की कीमत दिखेगी; बाकी के लिए कोटेशन मिलेगा।</p></div>
+<form class="formbox" id="orderForm">
+<div class="grid2"><div class="field"><label for="customer">आपका नाम *</label><input id="customer" required maxlength="80" placeholder="पूरा नाम"></div>
+<div class="field"><label for="mobile">मोबाइल नंबर *</label><input id="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का नंबर"></div></div>
+<div class="field"><label for="serviceSelect">सेवा *</label><select id="serviceSelect" required><option value="">सेवा चुनें</option></select></div>
+<div class="field"><label for="description">काम की जानकारी *</label><textarea id="description" rows="4" required maxlength="1500" placeholder="आपको किस प्रकार का काम करवाना है?"></textarea></div>
+<div class="total"><span>कीमत</span><strong id="priceText">सेवा चुनें</strong></div>
+<button class="btn wide" type="submit">WhatsApp पर ऑर्डर भेजें</button>
+<p class="note">यह ऑर्डर अनुरोध है, ऑनलाइन भुगतान या भुगतान रसीद नहीं। जिन सेवाओं की कीमत “पूछें” है, उनकी अंतिम कीमत काम देखने के बाद बताई जाएगी।</p>
+</form>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap"><h2>सीधे संपर्क करें</h2><p>सेवा, कीमत या ऑर्डर के बारे में पूछने के लिए WhatsApp पर संदेश भेजें।</p><a class="btn" href="https://wa.me/917990204562" target="_blank" rel="noopener">WhatsApp: 7990204562</a></div></section>
+</main>
+<footer>© <span id="year"></span> Santosh Satyarthi Tech. All rights reserved.</footer>
+<script>
+const WHATSAPP_NUMBER="917990204562";
+const catalog=[
+["Business Website Design",21000],["E-commerce Website",null],["Personal / Portfolio Website",null],["Landing Page",null],["Website Redesign",null],["Website Maintenance",null],
+["Android App Development",22000],["Business Management App",null],["Booking / Appointment App",null],["App Update / Bug Fixing",null],
+["Computer / Windows Services",999],["Windows Installation",null],["Software Installation",null],["Driver / Printer Setup",null],["Computer Troubleshooting",null],["Backup / Data Transfer",null],
+["Technical Support",300],["Logo / Graphic Design",null],["Social Media Design",null],["Basic SEO Setup",null],["Business Email Setup",null],["Google Business Profile Help",null]
+];
+const select=document.getElementById("serviceSelect");
+catalog.forEach(([name,price])=>{const o=document.createElement("option");o.value=name;o.textContent=name+(price?" — ₹"+price.toLocaleString("en-IN"):" — कीमत पूछें");select.appendChild(o)});
+function choose(name){select.value=name;updatePrice();document.getElementById("order").scrollIntoView({behavior:"smooth"})}
+function updatePrice(){const item=catalog.find(x=>x[0]===select.value);document.getElementById("priceText").textContent=!item?"सेवा चुनें":item[1]?"₹"+item[1].toLocaleString("en-IN"):"कीमत पूछें"}
+select.addEventListener("change",updatePrice);
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=document.getElementById("customer").value.trim(),phone=document.getElementById("mobile").value.trim(),service=select.value,details=document.getElementById("description").value.trim();
+ if(!/^[0-9]{10}$/.test(phone)){alert("कृपया 10 अंकों का सही मोबाइल नंबर लिखें।");return}
+ const item=catalog.find(x=>x[0]===service);if(!item){alert("कृपया सेवा चुनें।");return}
+ const price=item[1]?"₹"+item[1].toLocaleString("en-IN"):"काम के अनुसार कीमत की पुष्टि";
+ const msg="नया सर्विस ऑर्डर\nनाम: "+name+"\nमोबाइल: "+phone+"\nसेवा: "+service+"\nकीमत: "+price+"\nकाम की जानकारी: "+details+"\n\nकृपया मेरे ऑर्डर की पुष्टि करें।";
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank","noopener");
+});
+const search=document.getElementById("search"),cards=[...document.querySelectorAll(".service")],filters=[...document.querySelectorAll(".filter")];let active="all";
+function filterCards(){const q=search.value.toLowerCase();cards.forEach(c=>{const okCat=active==="all"||c.dataset.cat===active;const okText=(c.dataset.name+" "+c.innerText).toLowerCase().includes(q);c.style.display=okCat&&okText?"flex":"none"})}
+filters.forEach(b=>b.addEventListener("click",()=>{filters.forEach(x=>x.classList.remove("active"));b.classList.add("active");active=b.dataset.filter;filterCards()}));
+search.addEventListener("input",filterCards);
+</script>
+</body>
+</html>
